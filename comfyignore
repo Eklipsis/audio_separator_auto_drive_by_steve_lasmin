@@ -1,0 +1,4 @@
+# Exclude development & test assets when publishing to Comfy Registry
+tests/
+.github/
+*.zip

@@ -1,0 +1,20 @@
+[project]
+name = "audio_separator_auto_drive_by_steve_lasmin"
+description = "Audio Separator Auto-drive by Steve Lasmin — RAM-cached sample-accurate audio chunking with confirmation modal, start-from-chunk OOM resume, and exact frame-grid alignment for LTX-2.5 (8k+1) and MiniMax-H3 (17k+5)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Steve Lasmin", email = "real.eclipse@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Eklipsis/audio_separator_auto_drive_by_steve_lasmin"
+"Bug Tracker" = "https://github.com/Eklipsis/audio_separator_auto_drive_by_steve_lasmin/issues"
+Support = "https://boosty.to/stevelasmin"
+
+[tool.comfy]
+PublisherId = "stevelasmin4real"
+DisplayName = "Audio Separator Auto-drive by Steve Lasmin"
+Icon = ""
